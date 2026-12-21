@@ -45,7 +45,8 @@ def main():
     names = {"macos-arm64.dmg"}
     for arch in ("x64", "arm64"):
         names.update({f"linux-{arch}.AppImage", f"windows-{arch}-setup.exe", f"windows-{arch}.msi"})
-    check(voice, {f"Thalovant-Voice-{match[1]}-{suffix}" for suffix in names})
+    installers = {f"Thalovant-Voice-{match[1]}-{suffix}" for suffix in names}
+    check(voice, installers | {name + ".sha256" for name in installers})
     for page in range(1, 11):
         rows = json.loads(gh("api", f"{path}?per_page=50&page={page}"))
         for item in rows:
