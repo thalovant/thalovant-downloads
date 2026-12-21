@@ -9,17 +9,17 @@
 # Thalovant Downloads
 
 This is where the desktop builds of Thalovant Voice are published. The
-repository holds no code; every build lives on the
+repository hosts the installers on the
 [Releases page](https://github.com/thalovant/thalovant-downloads/releases), and
 the [latest release](https://github.com/thalovant/thalovant-downloads/releases/latest)
 is the one to install.
 
-Each release carries the same set of files for one version:
+Look for these files in the latest Voice desktop release.
 
 | Platform | File |
 | --- | --- |
 | Windows (x64 or ARM64) | `Thalovant-Voice-<version>-windows-<arch>-setup.exe`, or the `.msi` |
-| macOS (Apple silicon or Intel) | `Thalovant-Voice-<version>-macos-<arch>.dmg` |
+| macOS (Apple silicon) | `Thalovant-Voice-<version>-macos-arm64.dmg` |
 | Linux (x64 or ARM64) | `Thalovant-Voice-<version>-linux-<arch>.AppImage` |
 
 Every file has a `.sha256` beside it, and `SHA256SUMS` lists them all. To check
