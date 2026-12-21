@@ -34,5 +34,23 @@ links the right file for the computer you're on, and pairing happens through
 the setup link rather than the installer. [Install Voice](https://docs.thalovant.com/manage/install-thalovant-voice/)
 walks through the whole thing, including headless Linux.
 
+## Thalovant terminal
+
+`thalo`, the Thalovant terminal, is published here too, as releases tagged
+`thalo-v<version>`. The installers pick the newest one:
+
+```bash
+curl -fsSL https://thalovant.com/install.sh | sh     # Linux, macOS, FreeBSD
+```
+
+```powershell
+irm https://thalovant.com/install.ps1 | iex          # Windows
+```
+
+Each release has one archive per system (`thalo-<target>.tar.gz`, or `.zip`
+on Windows) and a `SHA256SUMS` that the installers check. The repository's
+Latest release stays the Voice desktop app, so link a version's own tag,
+not `releases/latest`.
+
 Found a security problem in a build? Please don't open an issue; follow the
 [security policy](https://github.com/thalovant/.github/blob/main/SECURITY.md).
